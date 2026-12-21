@@ -44,8 +44,8 @@ a{
 }
 a:hover{
     text-decoration: underline;
-    font-size: 25px;
-    color: #f8d2d2;
+    font-size: 20px;
+    color: #35ca089d;
     font-family: var(--font2);
 }
  section.normal{
